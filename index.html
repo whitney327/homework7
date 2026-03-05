@@ -1,0 +1,276 @@
+<!doctype html>
+<html>
+<head>
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container-fluid d-flex flex-column min-vh-100">
+
+    <!-- Header -->
+    <header>
+        <div class="row">
+            <div class="col text-dark p-3">
+                <h1>Whitney Manygoats</h1>
+                <h2>Cybersecurity student at NAU</h2>
+            </div>
+        </div>
+    </header>    
+
+    <!-- Main Layout Row -->
+    <div class="row flex-grow-1">
+
+    <!-- Sidebar -->
+    <div class="sidebar col-md-3 py-3">
+        <div
+            class="d-flex flex-column flex-shrink-0 p-3 bg-body-tertiary sticky-top"
+
+        >
+            <a
+            class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+            >
+            <svg
+                class="bi pe-none me-2"
+                width="40"
+                height="32"
+                aria-hidden="true"
+            >
+                <use xlink:href="#bootstrap"></use>
+            </svg>
+            <span class="fs-4">Site Navigation</span>
+            </a>
+            <hr />
+            <ul class="nav nav-pills flex-column mb-auto">
+            <li class="nav-item">
+                <a href="#summary" class="nav-link link-body-emphasis" aria-current="page">
+                <svg
+                    class="bi pe-none me-2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                >
+                    <use xlink:href="#home"></use>
+                </svg>
+                Summary
+                </a>
+            </li>
+            <li>
+                <a href="#skills" class="nav-link link-body-emphasis">
+                <svg
+                    class="bi pe-none me-2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                >
+                    <use xlink:href="#speedometer2"></use>
+                </svg>
+                Skills
+                </a>
+            </li>
+            <li>
+                <a href="#projects" class="nav-link link-body-emphasis">
+                <svg
+                    class="bi pe-none me-2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                >
+                    <use xlink:href="#table"></use>
+                </svg>
+                Projects
+                </a>
+            </li>
+            <li>
+                <a href="#education" class="nav-link link-body-emphasis">
+                <svg
+                    class="bi pe-none me-2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                >
+                    <use xlink:href="#grid"></use>
+                </svg>
+                Education
+                </a>
+            </li>
+            <li>
+                <a href="#contact" class="nav-link link-body-emphasis">
+                <svg
+                    class="bi pe-none me-2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                >
+                    <use xlink:href="#people-circle"></use>
+                </svg>
+                Contact Information
+                </a>
+            </li>
+            <hr />
+            <li class="d-flex justify-content-center">
+                <a href="https://drive.google.com/file/d/1M7TlpqUUCrunHTxNVqnqJydFoVk5JjPv/view?usp=sharing"
+                class="btn btn-dark"
+                id="downloadResume"
+                target="_blank">
+                Download Resume
+                </a> 
+            </li>
+            </ul>
+            
+        </div>
+        </div>
+    
+    
+    <!-- main section -->
+    <div class='col-md-9'>
+    <main class="p-4">
+        <!-- Summary Section -->
+        <section id="summary">
+            <div class="px-4 py-5 my-5">
+    <h1 class="display-5 fw-bold text-body-emphasis">Summary</h1>
+    <div class="col-lg mx-auto">
+        <p id="projectDeadline"></p>
+        <h2 id="greeting"></h2>
+    <p class="lead mb-4">
+        I am currently a Cybersecurity student at NAU. I have a passion for technology and protecting digital information.
+    </p>
+    <p class="lead mb-4">
+        I volunteered at my local hospital in Tuba City, Arizona, in help desk, where I found my passion of wanting to learn more about Cybersecurity. I noticed that the hospital's network was vulnerable to attacks, which motivated me to pursue a career in Cybersecurity.
+    </p>
+    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+    </div>
+    </div>
+</div>
+        </section>
+
+    <!-- Skills -->
+        <section id="skills">
+            <div class="px-4 py-5 my-5">
+    <h1 class="display-5 fw-bold text-body-emphasis">My Skills</h1>
+            <div class="card-group">
+    <div class="card">
+    <img src="./myfiles/images.jpeg" class=" skills-img card-img-top" alt="C">
+    <div class="card-body">
+        <h5 class="card-title">C Programming (beginner)</h5>
+        <p class="card-text">I did a few projects in C programming in the Fall semester of 2025, where I learned the basics of C programming, and how to integrate it with creating projects that can protect against attacks.</p>
+    </div>
+    </div>
+    <div class="card">
+    <img src="./myfiles/1_lJ32Bl-lHWmNMUSiSq17gQ.png" class="skills-img card-img-top" alt="HTML">
+    <div class="card-body">
+        <h5 class="card-title">HTML (beginner)</h5>
+        <p class="card-text">I took a web development course at Coconino Community College a few years ago, where I learned the basics of HTML and how to create simple webpages</p>
+    </div>
+    </div>
+    <div class="card">
+    <img src="./myfiles/1-.Linux-OS-The-open-source-operating-system-thats-changing-the-world.png" class="skills-img card-img-top" alt="linux">
+    <div class="card-body">
+        <h5 class="card-title">Linux command-line (beginner)</h5>
+        <p class="card-text">Last semester, I took a course in Linux fundamentals, where I learned how to navigate the Linux command-line interface and perform basic tasks. I am also taking another course on Linux system administration this semester to further enhance my skills.</p>
+    </div>
+    </div>
+</div>
+        </section>
+
+    <!-- projects -->
+    <div>
+        <div class="px-4 py-5 my-5">
+    <h1 class="display-5 fw-bold text-body-emphasis">Projects Showcase</h1>
+        <section id="projects">
+            <div class="card mb-3" style="max-width: auto;">
+    <div class="row g-0">
+    <div class="col-md-4">
+        <img src="./myfiles/project.png" class="img-fluid rounded-start" alt="linux project">
+    </div>
+    <div class="col-md-8">
+        <div class="card-body">
+        <h5 class="card-title">Linux Command-Line Project</h5>
+        <p class="card-text">In my linux course, I completed hands-on exercises using Linux commands to navigate directories, create files, and manage system resources. This project helped me to become comfortable with the Linux environment and its command-line interface.</p>
+        </div>
+    </div>
+    </div>
+</div>
+        </section>
+    </div>
+
+    <!-- Education and Experience section-->
+    <div>
+        <div class="px-4 py-5 my-5">
+            <h1 class="display-5 fw-bold text-body-emphasis">Education and Experience</h1>
+        <section id="education">
+    <h2>Education</h2>
+<table class="table table-hover">
+    <thead>
+    <tr>
+        <th scope="col">Degree/Program</th>
+        <th scope="col">School</th>
+        <th scope="col">Dates</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>B.S. Cybersecurity</td>
+        <td>Northern Arizona University</td>
+        <td>August 2025 - Present</td>
+    </tr>
+    <tr>
+        <td>High School Diploma</td>
+        <td>Primavera Online High School</td>
+        <td>December 2017</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Experience and Volunteer Work</h2>
+<table class="table table-hover">
+    <thead>
+    <tr>
+        <th scope="col">Role</th>
+        <th scope="col">Organization</th>
+        <th scope="col">Dates</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>Sales Associate</td>
+        <td>Dollar General</td>
+        <td>November 2024 - April 2024</td>
+    </tr>
+    <tr>
+        <td>Service Desk Volunteer</td>
+        <td>Tuba City Regional Health Care Center</td>
+        <td>March 2024 - June 2024</td>
+    </tr>
+    </tbody>
+</table>
+        </section>
+        </div>
+    </div>
+    </main>
+</div>
+    <footer class="py-3" class="bg-info">
+        <section id="contact">
+        <ul class="nav justify-content-center p-3">
+        <li class="nav-item">
+            <a href="mailto:wm327@nau.edu" class="nav-link px-2 text-body-secondary">Email</a>
+        </li>
+        <li class="nav-item">
+            <a href="tel:1234567890" class="nav-link px-2 text-body-secondary">Phone</a>
+        </li>
+        <li class="nav-item">
+            <a href="https://www.linkedin.com/in/whitney-manygoats-a115b2385" class="nav-link px-2 text-body-secondary">LinkedIn</a>
+        </li>
+        </ul>
+        <p class="text-center text-body-secondary">© Whitney's Portfolio</p>
+    </section>
+    </footer>
+    </div>
+    </div>
+
+    <script src="app.js">
+        console.log('Hello World!');
+    </script>
+</body>
+</html>
